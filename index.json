@@ -104,8 +104,8 @@
       "standing": null,
       "confidence": null,
       "claimId": "claim-f7604a4e946da46b1f7b66ac559ec7bd33d98f1f7c8dbc16eea15d0ce60134f5",
-      "version": 1,
-      "text": "# On Attention\n\nAttention is the substrate of care.\n",
+      "version": 2,
+      "text": "# On Attention\n\nAttention is the substrate of care. Revised.\n",
       "date": "2026-12-29T01:00:00.000Z",
       "state": "Settled",
       "disagreement": null,
@@ -150,11 +150,16 @@
           }
         ]
       },
-      "version_path": "versions/claim-f7604a4e946da46b1f7b66ac559ec7bd33d98f1f7c8dbc16eea15d0ce60134f5/1.md",
+      "version_path": "versions/claim-f7604a4e946da46b1f7b66ac559ec7bd33d98f1f7c8dbc16eea15d0ce60134f5/2.md",
       "versions": [
         {
           "version": 1,
           "version_path": "versions/claim-f7604a4e946da46b1f7b66ac559ec7bd33d98f1f7c8dbc16eea15d0ce60134f5/1.md",
+          "date": "2026-12-29T01:00:00.000Z"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-f7604a4e946da46b1f7b66ac559ec7bd33d98f1f7c8dbc16eea15d0ce60134f5/2.md",
           "date": "2026-12-29T01:00:00.000Z"
         }
       ]

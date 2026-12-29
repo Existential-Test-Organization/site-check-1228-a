@@ -16,4 +16,4 @@ org_ref: "88221100"
 
 # On Attention
 
-Attention is the substrate of care.
+Attention is the substrate of care. Revised.
