@@ -99,7 +99,7 @@
       "method_label": "L1-signed-cultivator-1.1",
       "method_path": "method/L1-signed-cultivator-1.1.md",
       "pointer_path": "attestations/records/record-kept.json",
-      "revoked": null,
+      "revoked": "2026-11-03T09:00:00.000Z",
       "band_now": null,
       "population_now": null,
       "standing_as_of": null,
