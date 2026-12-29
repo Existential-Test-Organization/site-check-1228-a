@@ -5,6 +5,7 @@ Read each claim at its path. Its version_path opens the current version. The ver
 earlier versions with their dates and the terms that applied to each one.
 A Set aside claim stays listed. A withdrawn claim is absent from the current tree and index.
 Read recorded ideas separately in ideas. They are never claims.
+The team’s [method L1-signed-cultivator-1.1](method/L1-signed-cultivator-1.1.md) is listed under repository.method.
 
 Read the files directly. There is no endpoint, no tool, no connector and no read log.
 The team declares its terms here and does not enforce them.

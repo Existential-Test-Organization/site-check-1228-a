@@ -59,6 +59,10 @@
         "the organization itself is named, by design — apart from the declared external-author exception, the only named party",
         "publication rhythm (cadence and volume) is visible at the organization level"
       ]
+    },
+    "method": {
+      "label": "L1-signed-cultivator-1.1",
+      "path": "method/L1-signed-cultivator-1.1.md"
     }
   },
   "genres": [
