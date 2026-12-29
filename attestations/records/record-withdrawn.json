@@ -1,0 +1,11 @@
+{
+  "recordId": "record-withdrawn",
+  "chain": 84532,
+  "layoutId": "layout",
+  "unitId": "publication-815434e41c7bc29fa0b7e68c8e43c6ff8026cae0314201ccc770f4d720575def",
+  "unitVersion": 1,
+  "fingerprint": "815434e41c7bc29fa0b7e68c8e43c6ff8026cae0314201ccc770f4d720575def",
+  "textCommit": "317ab5fd3619fd40f916fbd407c3cd8bf49a3cad",
+  "methodLabel": "L1-signed-cultivator-1.1",
+  "recordedAt": "2026-11-03T09:00:00.000Z"
+}
