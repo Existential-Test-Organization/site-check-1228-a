@@ -16,4 +16,4 @@ org_ref: "88221100"
 
 # Patience
 
-Patience first said plainly. See [[On Attention|care]].
+Patience, revised. See [[On Attention|care]].

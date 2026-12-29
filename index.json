@@ -255,8 +255,8 @@
       "standing": null,
       "confidence": null,
       "claimId": "claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c",
-      "version": 1,
-      "text": "# Patience\n\nPatience first said plainly. See [[On Attention|care]].\n",
+      "version": 2,
+      "text": "# Patience\n\nPatience, revised. See [[On Attention|care]].\n",
       "date": "2026-12-29T01:00:00.000Z",
       "state": "Settled",
       "disagreement": null,
@@ -301,11 +301,16 @@
           }
         ]
       },
-      "version_path": "versions/claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c/1.md",
+      "version_path": "versions/claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c/2.md",
       "versions": [
         {
           "version": 1,
           "version_path": "versions/claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c/1.md",
+          "date": "2026-12-29T01:00:00.000Z"
+        },
+        {
+          "version": 2,
+          "version_path": "versions/claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c/2.md",
           "date": "2026-12-29T01:00:00.000Z"
         }
       ]
