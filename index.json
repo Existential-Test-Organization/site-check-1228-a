@@ -76,7 +76,7 @@
     },
     {
       "name": "essays",
-      "artifact_count": 2
+      "artifact_count": 3
     },
     {
       "name": "changelog",
@@ -233,6 +233,79 @@
         {
           "version": 1,
           "version_path": "versions/claim-fc66a8c227d7f346590d8afe797392df8eb3cba1af6545275df1020b2d72b127/1.md",
+          "date": "2026-12-29T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "patience",
+      "title": "On Patience",
+      "path": "categories/Attention/On Patience.md",
+      "genre": "essays",
+      "categories": [
+        "Attention"
+      ],
+      "description": "A short description.",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "provenance": {
+        "attribution": "Fixture Collective",
+        "origin": "authored"
+      },
+      "standing": null,
+      "confidence": null,
+      "claimId": "claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c",
+      "version": 1,
+      "text": "# Patience\n\nPatience first said plainly. See [[On Attention|care]].\n",
+      "date": "2026-12-29T01:00:00.000Z",
+      "state": "Settled",
+      "disagreement": null,
+      "use": {
+        "charterVersion": "1",
+        "termsVersion": "1",
+        "terms": [
+          {
+            "term": "crawl",
+            "name": "Crawling",
+            "value": "Allowed"
+          },
+          {
+            "term": "conditions",
+            "name": "Conditions",
+            "value": ""
+          },
+          {
+            "term": "attribution",
+            "name": "Attribution",
+            "value": "Name Existential and link to the page you used."
+          },
+          {
+            "term": "training",
+            "name": "AI-training use",
+            "value": "Allowed"
+          },
+          {
+            "term": "contact",
+            "name": "Contact",
+            "value": "Open an issue on this repository."
+          },
+          {
+            "term": "date",
+            "name": "Date",
+            "value": "2026-08-04"
+          },
+          {
+            "term": "version",
+            "name": "Version",
+            "value": "1"
+          }
+        ]
+      },
+      "version_path": "versions/claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c/1.md",
+      "versions": [
+        {
+          "version": 1,
+          "version_path": "versions/claim-889d876560634321ce3833d6f1e5ebbb794028cada96a61d9947a50435ab019c/1.md",
           "date": "2026-12-29T01:00:00.000Z"
         }
       ]
