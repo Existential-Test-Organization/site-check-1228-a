@@ -1,0 +1,11 @@
+{
+  "recordId": "record-kept",
+  "chain": 84532,
+  "layoutId": "layout",
+  "unitId": "publication-beb51bb59ac0f951e02d6f6128c228ff2fbc4f6d0d1868455b118c539aa6d348",
+  "unitVersion": 1,
+  "fingerprint": "beb51bb59ac0f951e02d6f6128c228ff2fbc4f6d0d1868455b118c539aa6d348",
+  "textCommit": "7a0d848a3fbc850328ad1450d9295c0d57327dee",
+  "methodLabel": "L1-signed-cultivator-1.1",
+  "recordedAt": "2026-11-03T09:00:00.000Z"
+}

@@ -84,7 +84,25 @@
     }
   ],
   "categories": [],
-  "ideas": [],
+  "ideas": [
+    {
+      "fingerprint": "beb51bb59ac0f951e02d6f6128c228ff2fbc4f6d0d1868455b118c539aa6d348",
+      "path": "attestations/beb51bb59ac0f951e02d6f6128c228ff2fbc4f6d0d1868455b118c539aa6d348.md",
+      "version": 1,
+      "band": 2,
+      "population": 15,
+      "recorded_at": "2026-11-03T09:00:00.000Z",
+      "method_label": "L1-signed-cultivator-1.1",
+      "method_path": "method/L1-signed-cultivator-1.1.md",
+      "pointer_path": "attestations/records/record-kept.json",
+      "revoked": null,
+      "band_now": null,
+      "population_now": null,
+      "standing_as_of": null,
+      "refines": null,
+      "refines_pointer_path": null
+    }
+  ],
   "artifacts": [
     {
       "id": "target",
